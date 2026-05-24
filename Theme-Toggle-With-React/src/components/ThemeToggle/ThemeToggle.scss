@@ -1,0 +1,102 @@
+@import "../../styles/variables";
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.themeContainer {
+    width: 100%;
+    min-height: 100vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    transition: $transition;
+    padding: 20px;
+
+    .themeCard {
+        width: 100%;
+        max-width: 400px;
+
+        padding: 2rem;
+
+        border-radius: $radius;
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+        gap: 1rem;
+
+        text-align: center;
+
+        transition: $transition;
+
+        box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.15);
+
+        .icon {
+            font-size: 4rem;
+        }
+
+        h1 {
+            font-size: 2rem;
+            font-weight: 700;
+        }
+
+        p {
+            font-size: 1rem;
+            line-height: 1.5;
+        }
+
+        button {
+            border: none;
+            outline: none;
+
+            padding: 0.9rem 1.5rem;
+
+            border-radius: 0.7rem;
+
+            cursor: pointer;
+
+            font-size: 1rem;
+            font-weight: 600;
+
+            transition: $transition;
+
+            &:hover {
+                transform: scale(1.05);
+            }
+        }
+    }
+}
+
+.light {
+    background: $primary-light;
+    color: $primary-dark;
+
+    .themeCard {
+        background: $white;
+
+        button {
+            background: $primary-dark;
+            color: $white;
+        }
+    }
+}
+
+.dark {
+    background: $primary-dark;
+    color: $primary-light;
+
+    .themeCard {
+        background: darkolivegreen;
+
+        button {
+            background: $primary-light;
+            color: $primary-dark;
+        }
+    }
+}
